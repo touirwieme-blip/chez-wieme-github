@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://touirwieme-blip.github.io/plat-d-etudiant/sitemap.xml
+Sitemap: https://chez-wieme-github.vercel.app/sitemap.xml

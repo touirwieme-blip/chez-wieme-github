@@ -23,7 +23,7 @@
 /* WhatsApp : indicatif + numéro, sans +, sans espace.
    Exemple : "21612345678". Laissez vide en attendant. */
 const CONTACT = {
-  whatsapp: "",
+  whatsapp: "21653011697",
   instagram: "https://www.instagram.com/",
   facebook: "https://www.facebook.com/"
 };
@@ -76,7 +76,7 @@ const CATALOG = [
     priceCents: 1200,
     emoji: "🍛",
     visual: "couscous",
-    image: "images/couscous.jpg",
+    image: "images/couscous-poulet-legumes.jpg",
     badge: "Le classique",
     shortDescription: "Poulet tendre, légumes de saison et semoule fine.",
     description:
@@ -92,7 +92,7 @@ const CATALOG = [
     priceCents: 1000,
     emoji: "🍚",
     visual: "riz",
-    image: "images/image-3.jpg",
+    image: "images/riz-poulet-marine.jpg",
     badge: "La signature",
     shortDescription: "Riz parfumé, poulet mariné et petits légumes.",
     description:
@@ -108,7 +108,7 @@ const CATALOG = [
     priceCents: 900,
     emoji: "🍳",
     visual: "ojja",
-    image: "images/ojja.jpg",
+    image: "images/ojja-merguez.jpg",
     badge: "Pour les gourmands",
     shortDescription: "Œufs, tomates, poivrons et merguez, avec du pain frais.",
     description:
