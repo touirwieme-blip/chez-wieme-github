@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Vérification du compte Chez Wieme.">
+  <meta name="description" content="Vérifiez votre compte étudiant Chez Wieme avec le code de démonstration.">
   <link rel="canonical" href="https://chez-wieme-github.vercel.app/verification.html">
   <meta name="robots" content="noindex, follow">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Chez Wieme">
-  <meta property="og:title" content="Chez Wieme — Cuisine maison pour étudiants">
+  <meta property="og:title" content="Vérification du compte — Chez Wieme">
   <meta property="og:description" content="Des plats maison généreux livrés aux étudiants du foyer et de la faculté en Tunisie.">
   <meta property="og:url" content="https://chez-wieme-github.vercel.app/verification.html">
   <meta name="theme-color" content="#1d1511">
-  <title>Vérification — Chez Wieme</title>
+  <title>Vérification du compte — Chez Wieme</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -63,77 +63,48 @@
 
   <main id="contenu">
 
-    <section class="section">
+    <section class="page-hero">
       <div class="container">
-        <div class="auth-layout">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li aria-current="page">Vérification</li>
+          </ol>
+        </nav>
+        <p class="kicker">Mon espace</p>
+        <h1>Vérifier votre compte.</h1>
+        <p>Saisissez le code de démonstration à 6 chiffres (<strong>123456</strong>) pour activer votre compte.</p>
+      </div>
+    </section>
 
-          <aside class="auth-aside">
-            <p class="kicker kicker--light">Dernière étape</p>
-            <h2>Vérifions votre adresse.</h2>
-            <p>
-              Dans une vraie boutique, un e-mail contenant un code serait envoyé.
-              Ici, tout est simulé : le code est affiché ci-contre.
-            </p>
-            <ul class="auth-list">
-              <li>Aucun e-mail réel n'est envoyé</li>
-              <li>Code de démonstration : 123456</li>
-              <li>Vérification stockée dans le navigateur</li>
-            </ul>
-          </aside>
+    <section class="section section--tight">
+      <div class="container">
+        <div class="form-card">
+          <div class="alert alert-error" data-verify-error hidden></div>
+          <div class="alert alert-info" data-verify-success hidden></div>
 
-          <div class="auth-card">
-            <h1>Vérifier votre e-mail</h1>
-            <p>
-              Saisissez le code à 6 chiffres pour activer le compte
-              <strong data-verify-email>votre adresse</strong>.
-            </p>
-
-            <div class="code-box">
-              <strong>123456</strong>
-              <span>Code de démonstration — affiché volontairement</span>
-            </div>
-
-            <div class="alert alert-error" data-verify-error role="alert" hidden></div>
-            <div class="alert alert-success" data-verify-success role="status" hidden></div>
-
-            <form data-verify-form novalidate>
-              <div class="form-group">
-                <label for="verify-code">Code à 6 chiffres <span class="required">*</span></label>
-                <input
-                  type="text"
-                  id="verify-code"
-                  name="code"
-                  inputmode="numeric"
-                  pattern="[0-9]{6}"
-                  maxlength="6"
-                  autocomplete="one-time-code"
-                  placeholder="123456"
-                  required
-                  aria-describedby="erreur-verify-code"
-                >
-                <p class="error" id="erreur-verify-code"></p>
-              </div>
-
-              <button class="btn btn-primary btn-full" type="submit">Vérifier mon compte</button>
-            </form>
-
-            <p class="auth-switch">
-              Vous n'avez pas reçu de code ? <a href="#" data-resend-code>Renvoyer le code</a>
-            </p>
-
-            <div class="empty-state" data-verify-no-email hidden>
-              <span class="empty-state-icon" aria-hidden="true">✉️</span>
-              <h2>Aucune adresse à vérifier.</h2>
-              <p>Créez d'abord un compte, puis revenez sur cette page avec le code 123456.</p>
-              <a class="btn btn-primary" href="inscription.html">Créer un compte</a>
-            </div>
-
-            <p class="auth-help">
-              Déjà vérifié ? <a href="connexion.html">Se connecter</a><br>
-              Démonstration locale : la vérification ne quitte pas votre navigateur.
-            </p>
+          <div class="empty-state" data-verify-no-email hidden>
+            <h2>Aucune adresse à vérifier.</h2>
+            <p>Créez d'abord un compte ou connectez-vous.</p>
+            <a class="btn btn-primary" href="inscription.html">Créer un compte</a>
           </div>
 
+          <form data-verify-form novalidate>
+            <p class="form-note">Compte concerné : <strong data-verify-email>—</strong></p>
+
+            <div class="form-group">
+              <label for="verify-code">Code de vérification <span class="required">*</span></label>
+              <input type="text" id="verify-code" name="code" inputmode="numeric" maxlength="6" placeholder="123456" aria-describedby="erreur-verify-code" required>
+              <p class="error" id="erreur-verify-code"></p>
+            </div>
+
+            <button class="btn btn-primary btn-full" type="submit">Valider le code</button>
+
+            <p class="form-note">
+              Code de démonstration : <strong>123456</strong> ·
+              <a class="text-link" href="#" data-resend-code>Renvoyer le code</a>
+            </p>
+          </form>
         </div>
       </div>
     </section>
