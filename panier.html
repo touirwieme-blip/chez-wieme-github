@@ -89,7 +89,7 @@
 
         <div class="cart-layout" data-cart-content>
           <div>
-            <div class="cart-items" data-cart-items></div>
+            <div class="cart-items" data-cart-list></div>
 
             <noscript>
               <p class="alert alert-info">Activez JavaScript pour afficher et gérer les articles de votre panier.</p>
@@ -98,6 +98,7 @@
 
           <aside class="cart-summary" aria-label="Récapitulatif du panier">
             <h2>Récapitulatif</h2>
+            <p class="free-shipping" data-free-shipping></p>
             <div class="summary-lines">
               <div class="summary-line">
                 <span>Sous-total</span>
@@ -114,9 +115,9 @@
             </div>
 
             <div class="summary-actions">
-              <a class="btn btn-primary" href="commande.html" data-checkout-link>Passer la commande</a>
+              <a class="btn btn-primary" href="commande.html" data-cart-checkout>Passer la commande</a>
+              <p class="form-note" data-cart-checkout-note></p>
               <a class="btn btn-secondary" href="plats.html">Continuer mes choix</a>
-              <button class="btn btn-ghost" type="button" data-cart-clear>Vider le panier</button>
             </div>
           </aside>
         </div>
