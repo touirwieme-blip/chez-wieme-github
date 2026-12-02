@@ -1,0 +1,10 @@
+# Chez Wieme
+> Cuisine maison et livraison de repas pour les étudiants du foyer et de la faculté à Sousse (prix en DT).
+
+## Pages principales
+- [Accueil](https://chez-wieme-github.vercel.app/): Présentation du service et plats populaires
+- [La carte](https://chez-wieme-github.vercel.app/plats.html): Tous les plats maison et formules
+- [Plats principaux](https://chez-wieme-github.vercel.app/plats-principaux.html): Couscous, riz au poulet, ojja merguez
+- [Formules étudiantes](https://chez-wieme-github.vercel.app/formules-etudiantes.html): Formule 5 repas par semaine à 45,00 DT
+- [À propos](https://chez-wieme-github.vercel.app/a-propos.html): Histoire et démarche du projet étudiant
+- [Contact](https://chez-wieme-github.vercel.app/contact.html): Questions et prise de contact

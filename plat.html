@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Découvrez un plat Chez Wieme : ingrédients, prix et ajout au panier. Cuisine maison livrée au foyer et à la faculté.">
-  <link rel="canonical" href="https://chez-wieme-github.vercel.app/plat.html">
-  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="Découvrez toute la carte Chez Wieme : plats maison généreux et formules étudiantes livrées au foyer et à la faculté à Sousse.">
+  <link rel="canonical" href="https://chez-wieme-github.vercel.app/plats.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Chez Wieme">
-  <meta property="og:title" content="Chez Wieme — Cuisine maison pour étudiants">
+  <meta property="og:title" content="La carte — Chez Wieme">
   <meta property="og:description" content="Des plats maison généreux livrés aux étudiants du foyer et de la faculté en Tunisie.">
-  <meta property="og:url" content="https://chez-wieme-github.vercel.app/plat.html">
+  <meta property="og:url" content="https://chez-wieme-github.vercel.app/plats.html">
   <meta name="theme-color" content="#1d1511">
-  <title>Détail d'un plat — Chez Wieme</title>
+  <title>La carte — Chez Wieme</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -63,83 +62,54 @@
 
   <main id="contenu">
 
-    <section class="section section--tight">
+    <section class="page-hero page-hero--photo">
       <div class="container">
         <nav class="breadcrumb" aria-label="Fil d'Ariane">
           <ol>
             <li><a href="index.html">Accueil</a></li>
-            <li><a href="plats.html">La carte</a></li>
-            <li aria-current="page">Détail du plat</li>
+            <li aria-current="page">La carte</li>
           </ol>
         </nav>
+        <p class="kicker">Notre carte</p>
+        <h1>Des plats maison, préparés avec soin.</h1>
+        <p>Choisissez un plat à l'unité ou optez pour notre formule de 5 repas par semaine.</p>
+        <div class="cta-band-actions" style="margin-top: 18px;">
+          <a class="btn btn-primary btn-small" href="plats-principaux.html">Plats principaux</a>
+          <a class="btn btn-secondary btn-small" href="formules-etudiantes.html">Formules étudiantes</a>
+        </div>
+      </div>
+      <img class="page-hero-photo" src="images/riz-poulet-marine.jpg" alt="" aria-hidden="true">
+    </section>
 
-        <div class="detail-layout" data-product-detail>
-          <div class="detail-visual dish-visual--couscous" data-detail-visual role="img" aria-label="Illustration du plat">
-            <img class="detail-photo" data-detail-image alt="" hidden>
-            <span class="detail-emoji" data-detail-emoji aria-hidden="true">🍛</span>
+    <section class="section">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="kicker">Tous les choix</p>
+            <h2>Plats &amp; formules disponibles</h2>
           </div>
-
-          <div class="detail-body">
-            <p class="kicker" data-detail-category>Plat principal</p>
-            <h1 data-detail-name>Le plat</h1>
-            <p class="detail-price">
-              <strong data-detail-price>0,00 DT</strong>
-              <span data-detail-price-note>TTC</span>
-            </p>
-            <p class="detail-description" data-detail-description>Chargement du plat…</p>
-
-            <ul class="feature-list" data-detail-features></ul>
-
-            <div class="detail-actions">
-              <div class="qty-control" role="group" aria-label="Quantité">
-                <button type="button" data-detail-minus aria-label="Diminuer la quantité">−</button>
-                <span data-detail-qty aria-live="polite">1</span>
-                <button type="button" data-detail-plus aria-label="Augmenter la quantité">+</button>
-              </div>
-              <button class="btn btn-primary" type="button" data-detail-add>Ajouter au panier</button>
-              <a class="btn btn-secondary" href="https://wa.me/" data-detail-whatsapp target="_blank" rel="noopener">💬 Commander sur WhatsApp</a>
-            </div>
-
-            <p class="form-note">
-              Retour à la catégorie : <a class="text-link" href="plats.html" data-detail-category-link>La carte</a>
-            </p>
-          </div>
+          <a class="text-link" href="panier.html">Voir mon panier →</a>
         </div>
 
-        <div class="empty-state" data-detail-missing hidden>
-          <span class="empty-state-icon" aria-hidden="true">🍽️</span>
-          <h2>Ce plat n'est pas disponible.</h2>
-          <p>Il a peut-être changé de nom ou n'est plus à la carte cette semaine.</p>
-          <a class="btn btn-primary" href="plats.html">Revenir à la carte</a>
-        </div>
+        <div class="dish-grid" data-catalog="all"></div>
+
+        <noscript>
+          <p class="alert alert-info">Activez JavaScript pour afficher les plats et ajouter au panier.</p>
+        </noscript>
       </div>
     </section>
 
     <section class="section section-alt">
       <div class="container">
-        <div class="section-head split">
-          <div>
-            <p class="kicker">À découvrir aussi</p>
-            <h2>D'autres plats qui pourraient vous plaire.</h2>
-          </div>
-          <a class="text-link" href="plats.html">Toute la carte →</a>
-        </div>
-
-        <div class="dish-grid" data-related></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
         <div class="cta-band">
           <div>
-            <p class="kicker">Une question sur ce plat ?</p>
-            <h2>On vous répond directement.</h2>
-            <p>Allergies, ingrédients ou quantité : écrivez-nous sur WhatsApp ou depuis la page Contact.</p>
+            <p class="kicker">Envie d'une semaine tranquille ?</p>
+            <h2>La formule étudiante : 5 repas pour 45,00 DT.</h2>
+            <p>Livraison au foyer ou à la faculté, menu confirmé avec vous.</p>
           </div>
           <div class="cta-band-actions">
-            <a class="btn btn-primary" href="contact.html">Nous contacter</a>
-            <a class="btn btn-ghost-light" href="panier.html">Voir mon panier</a>
+            <a class="btn btn-primary" href="formules-etudiantes.html">Découvrir la formule</a>
+            <a class="btn btn-ghost-light" href="contact.html">Une question ?</a>
           </div>
         </div>
       </div>
@@ -205,3 +175,4 @@
   <script src="script.js"></script>
 </body>
 </html>
+2. ملف plats-principaux.html (الأطباق الرئيسية فقط)

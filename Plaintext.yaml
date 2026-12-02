@@ -1,0 +1,9 @@
+Plaintext
+User-agent: *
+Allow: /
+Disallow: /panier.html
+Disallow: /compte.html
+Disallow: /connexion.html
+Disallow: /inscription.html
+
+Sitemap: https://chez-wieme-github.vercel.app/sitemap.xml

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://chez-wieme-github.vercel.app/</loc>
+  </url>
+  <url>
+    <loc>https://chez-wieme-github.vercel.app/plats.html</loc>
+  </url>
+  <url>
+    <loc>https://chez-wieme-github.vercel.app/plats-principaux.html</loc>
+  </url>
+  <url>
+    <loc>https://chez-wieme-github.vercel.app/formules-etudiantes.html</loc>
+  </url>
+  <url>
+    <loc>https://chez-wieme-github.vercel.app/a-propos.html</loc>
+  </url>
+  <url>
+    <loc>https://chez-wieme-github.vercel.app/contact.html</loc>
+  </url>
+</urlset>

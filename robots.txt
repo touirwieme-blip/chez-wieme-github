@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /panier.html
+Disallow: /compte.html
+Disallow: /connexion.html
+Disallow: /inscription.html
+Disallow: /verification.html
+Disallow: /confirmation.html
 
 Sitemap: https://chez-wieme-github.vercel.app/sitemap.xml
